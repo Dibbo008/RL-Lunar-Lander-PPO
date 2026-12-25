@@ -26,7 +26,7 @@ Each model was evaluated over 100 episodes on the unmodified environment, so cus
 | `base` | 1,000,000 | 263.5 | 19.2 |
 | `time` | 1,000,000 | 244.5 | 44.2 |
 | `hack` | 1,250,000 | 261.1 | 24.3 |
-| `fix` | 1,250,000 | 267.2 | 21.7 |
+| `fix` | 1,000,000 | 267.2 | 21.7 |
 
 All four variants solved the task. The `hack` bonus did not lower the average evaluation score.
 
