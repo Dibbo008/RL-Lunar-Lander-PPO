@@ -1,0 +1,4 @@
+swig
+gymnasium[box2d]
+stable-baselines3
+moviepy
